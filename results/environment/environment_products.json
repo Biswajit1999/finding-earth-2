@@ -6,23 +6,23 @@
     },
     "results/environment/bolometric_vs_xuv.svg": {
       "bytes": 79750,
-      "sha256": "8ee53186c3b807ad02edaad28efd97fba15f07b246fcee957729d2786eab6099"
+      "sha256": "5dc0317369ac8d830bc0c080199e693da0c5755dbd2fb449c2a511b7612dcf9e"
     },
     "results/environment/escape_sensitivity.png": {
-      "bytes": 149813,
-      "sha256": "7a568d32ce0b88d519a0225c435a1e0bc7c9aaf6438debf6d9b0853586c2bbfa"
+      "bytes": 149764,
+      "sha256": "9c0937964599be3c5505c3fd425bea7104f6bde0650691c78e61824871994829"
     },
     "results/environment/escape_sensitivity.svg": {
-      "bytes": 86810,
-      "sha256": "cf6ebbadb3269ab6d7fbae0636a0ddeb5f20d5824aac2abfe53e269417298a86"
+      "bytes": 86781,
+      "sha256": "86351a313d849c985da438a17ce4f5452dbd2a19568fcf60c9e4de60d4a8e15b"
     },
     "results/environment/xuv_escape_scenarios.csv": {
-      "bytes": 18706,
-      "sha256": "4b4c05f9c53866e6567218f89452985749861c067e748b99e5536dfeb90bb777"
+      "bytes": 18705,
+      "sha256": "2307b0ca79260910df1752de6b0d6ee42d96150577a8abe2ca62c2ccfd6e5429"
     },
     "results/environment/xuv_escape_scenarios.json": {
-      "bytes": 757873,
-      "sha256": "aff0cfcea0edbf76f61da72052b2ebeb86f3fdf319aaba297d6afbcb8e6068bc"
+      "bytes": 757871,
+      "sha256": "0a4d4f3d6d5b6c5c91e97390d55dd8524b7f19b18f613c33b4e19f1be291c104"
     }
   },
   "product": "Phase 8 XUV environment and atmospheric-escape scenarios",
