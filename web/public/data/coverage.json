@@ -1,65 +1,65 @@
 {
- "generated_utc": "2026-09-23T09:27:59Z",
+ "generated_utc": "2026-12-08T15:56:52Z",
  "rows": [
   {
    "quantity": "Planet radius",
    "column": "pl_rade",
-   "n_with_value": 6316,
-   "pct_with_value": 99.21,
+   "n_with_value": 6426,
+   "pct_with_value": 99.23,
    "uncertainty_applicable": true,
-   "n_with_uncertainty": 4401.0,
-   "pct_with_uncertainty": 69.13
+   "n_with_uncertainty": 4493.0,
+   "pct_with_uncertainty": 69.38
   },
   {
    "quantity": "Planet mass",
    "column": "pl_bmasse",
-   "n_with_value": 6335,
-   "pct_with_value": 99.51,
+   "n_with_value": 6445,
+   "pct_with_value": 99.52,
    "uncertainty_applicable": true,
-   "n_with_uncertainty": 3086.0,
-   "pct_with_uncertainty": 48.48
+   "n_with_uncertainty": 3130.0,
+   "pct_with_uncertainty": 48.33
   },
   {
    "quantity": "Bulk density",
    "column": "pl_dens",
-   "n_with_value": 6222,
-   "pct_with_value": 97.74,
+   "n_with_value": 6330,
+   "pct_with_value": 97.75,
    "uncertainty_applicable": true,
-   "n_with_uncertainty": 1475.0,
-   "pct_with_uncertainty": 23.17
+   "n_with_uncertainty": 1501.0,
+   "pct_with_uncertainty": 23.18
   },
   {
    "quantity": "Orbital period",
    "column": "pl_orbper",
-   "n_with_value": 6016,
-   "pct_with_value": 94.5,
+   "n_with_value": 6118,
+   "pct_with_value": 94.47,
    "uncertainty_applicable": true,
-   "n_with_uncertainty": 5521.0,
-   "pct_with_uncertainty": 86.73
+   "n_with_uncertainty": 5616.0,
+   "pct_with_uncertainty": 86.72
   },
   {
    "quantity": "Semi-major axis",
    "column": "pl_orbsmax",
-   "n_with_value": 5936,
-   "pct_with_value": 93.25,
+   "n_with_value": 5977,
+   "pct_with_value": 92.29,
    "uncertainty_applicable": true,
-   "n_with_uncertainty": 3958.0,
-   "pct_with_uncertainty": 62.17
+   "n_with_uncertainty": 3998.0,
+   "pct_with_uncertainty": 61.74
   },
   {
    "quantity": "Orbital eccentricity",
    "column": "pl_orbeccen",
-   "n_with_value": 5301,
-   "pct_with_value": 83.27,
+   "n_with_value": 5404,
+   "pct_with_value": 83.45,
    "uncertainty_applicable": true,
-   "n_with_uncertainty": 1921.0,
-   "pct_with_uncertainty": 30.18
+   "n_with_uncertainty": 1947.0,
+   "pct_with_uncertainty": 30.06
   },
   {
    "quantity": "Incident flux",
    "column": "insol_used",
-   "n_with_value": 5776,
-   "pct_with_value": 90.73,
+   "n_with_value": 5878,
+   "pct_with_value": 90.77,
    "uncertainty_applicable": false,
    "n_with_uncertainty": null,
    "pct_with_uncertainty": null
@@ -67,8 +67,8 @@
   {
    "quantity": "Equilibrium temperature",
    "column": "teq_used",
-   "n_with_value": 5838,
-   "pct_with_value": 91.71,
+   "n_with_value": 5940,
+   "pct_with_value": 91.72,
    "uncertainty_applicable": false,
    "n_with_uncertainty": null,
    "pct_with_uncertainty": null
@@ -76,65 +76,65 @@
   {
    "quantity": "Stellar effective temperature",
    "column": "st_teff",
-   "n_with_value": 6062,
-   "pct_with_value": 95.22,
+   "n_with_value": 6165,
+   "pct_with_value": 95.2,
    "uncertainty_applicable": true,
-   "n_with_uncertainty": 5751.0,
-   "pct_with_uncertainty": 90.34
+   "n_with_uncertainty": 5858.0,
+   "pct_with_uncertainty": 90.46
   },
   {
    "quantity": "Stellar radius",
    "column": "st_rad",
-   "n_with_value": 6038,
-   "pct_with_value": 94.85,
+   "n_with_value": 6140,
+   "pct_with_value": 94.81,
    "uncertainty_applicable": true,
-   "n_with_uncertainty": 5762.0,
-   "pct_with_uncertainty": 90.51
+   "n_with_uncertainty": 5865.0,
+   "pct_with_uncertainty": 90.57
   },
   {
    "quantity": "Stellar mass",
    "column": "st_mass",
-   "n_with_value": 6357,
+   "n_with_value": 6467,
    "pct_with_value": 99.86,
    "uncertainty_applicable": true,
-   "n_with_uncertainty": 6080.0,
-   "pct_with_uncertainty": 95.51
+   "n_with_uncertainty": 6189.0,
+   "pct_with_uncertainty": 95.57
   },
   {
    "quantity": "Stellar luminosity",
    "column": "st_lum",
-   "n_with_value": 6044,
-   "pct_with_value": 94.94,
+   "n_with_value": 6146,
+   "pct_with_value": 94.9,
    "uncertainty_applicable": true,
-   "n_with_uncertainty": 3862.0,
-   "pct_with_uncertainty": 60.67
+   "n_with_uncertainty": 3962.0,
+   "pct_with_uncertainty": 61.18
   },
   {
    "quantity": "Stellar metallicity",
    "column": "st_met",
-   "n_with_value": 5718,
-   "pct_with_value": 89.82,
+   "n_with_value": 5771,
+   "pct_with_value": 89.11,
    "uncertainty_applicable": true,
-   "n_with_uncertainty": 5432.0,
-   "pct_with_uncertainty": 85.33
+   "n_with_uncertainty": 5487.0,
+   "pct_with_uncertainty": 84.73
   },
   {
    "quantity": "Stellar age",
    "column": "st_age",
-   "n_with_value": 4910,
-   "pct_with_value": 77.13,
+   "n_with_value": 4945,
+   "pct_with_value": 76.36,
    "uncertainty_applicable": true,
-   "n_with_uncertainty": 4654.0,
-   "pct_with_uncertainty": 73.11
+   "n_with_uncertainty": 4688.0,
+   "pct_with_uncertainty": 72.39
   },
   {
    "quantity": "System distance",
    "column": "sy_dist",
-   "n_with_value": 6338,
-   "pct_with_value": 99.56,
+   "n_with_value": 6448,
+   "pct_with_value": 99.57,
    "uncertainty_applicable": true,
-   "n_with_uncertainty": 6228.0,
-   "pct_with_uncertainty": 97.83
+   "n_with_uncertainty": 6338.0,
+   "pct_with_uncertainty": 97.87
   }
  ]
 }

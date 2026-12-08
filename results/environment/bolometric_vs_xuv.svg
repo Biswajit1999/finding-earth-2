@@ -74,15 +74,15 @@ z
      <use xlink:href="#m1b5760f9ef" x="536.038114" y="106.450156" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
      <use xlink:href="#m1b5760f9ef" x="285.958854" y="271.242491" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
      <use xlink:href="#m1b5760f9ef" x="329.526214" y="152.361316" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
-     <use xlink:href="#m1b5760f9ef" x="491.72482" y="347.651669" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
      <use xlink:href="#m1b5760f9ef" x="308.596527" y="219.108687" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
+     <use xlink:href="#m1b5760f9ef" x="491.72482" y="347.651669" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
      <use xlink:href="#m1b5760f9ef" x="322.273793" y="357.5941" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
      <use xlink:href="#m1b5760f9ef" x="503.588241" y="313.778235" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
      <use xlink:href="#m1b5760f9ef" x="155.361962" y="160.306851" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
      <use xlink:href="#m1b5760f9ef" x="474.653307" y="168.249563" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
      <use xlink:href="#m1b5760f9ef" x="231.500263" y="383.553447" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
-     <use xlink:href="#m1b5760f9ef" x="677.392658" y="346.869333" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
      <use xlink:href="#m1b5760f9ef" x="462.523908" y="219.931195" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
+     <use xlink:href="#m1b5760f9ef" x="677.392658" y="346.869333" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
      <use xlink:href="#m1b5760f9ef" x="357.800875" y="362.981216" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
      <use xlink:href="#m1b5760f9ef" x="483.061522" y="354.801173" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
      <use xlink:href="#m1b5760f9ef" x="433.225462" y="172.06888" style="fill: #596377; fill-opacity: 0.72; stroke: #596377; stroke-opacity: 0.72"/>
@@ -110,8 +110,8 @@ z
      <use xlink:href="#m8820140dc7" x="175.320482" y="285.806041" style="fill: #52d3e1; stroke: #ffffff; stroke-width: 0.6"/>
      <use xlink:href="#m8820140dc7" x="454.133338" y="235.121331" style="fill: #52d3e1; stroke: #ffffff; stroke-width: 0.6"/>
      <use xlink:href="#m8820140dc7" x="374.046648" y="94.581205" style="fill: #52d3e1; stroke: #ffffff; stroke-width: 0.6"/>
-     <use xlink:href="#m8820140dc7" x="230.380598" y="120.697906" style="fill: #52d3e1; stroke: #ffffff; stroke-width: 0.6"/>
      <use xlink:href="#m8820140dc7" x="127.801605" y="139.345491" style="fill: #52d3e1; stroke: #ffffff; stroke-width: 0.6"/>
+     <use xlink:href="#m8820140dc7" x="230.380598" y="120.697906" style="fill: #52d3e1; stroke: #ffffff; stroke-width: 0.6"/>
      <use xlink:href="#m8820140dc7" x="516.820469" y="68.6267" style="fill: #52d3e1; stroke: #ffffff; stroke-width: 0.6"/>
      <use xlink:href="#m8820140dc7" x="696.251334" y="36.0084" style="fill: #52d3e1; stroke: #ffffff; stroke-width: 0.6"/>
     </g>
@@ -1770,23 +1770,6 @@ z
     </g>
    </g>
    <g id="text_16">
-    <!-- TRAPPIST-1 f -->
-    <g style="fill: #ffffff" transform="translate(235.380598 115.697906) scale(0.08 -0.08)">
-     <use xlink:href="#DejaVuSans-37"/>
-     <use xlink:href="#DejaVuSans-35" transform="translate(61.078125 0)"/>
-     <use xlink:href="#DejaVuSans-24" transform="translate(126.515625 0)"/>
-     <use xlink:href="#DejaVuSans-33" transform="translate(194.921875 0)"/>
-     <use xlink:href="#DejaVuSans-33" transform="translate(255.21875 0)"/>
-     <use xlink:href="#DejaVuSans-2c" transform="translate(315.515625 0)"/>
-     <use xlink:href="#DejaVuSans-36" transform="translate(345.015625 0)"/>
-     <use xlink:href="#DejaVuSans-37" transform="translate(408.5 0)"/>
-     <use xlink:href="#DejaVuSans-10" transform="translate(460.40625 0)"/>
-     <use xlink:href="#DejaVuSans-14" transform="translate(496.484375 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(560.109375 0)"/>
-     <use xlink:href="#DejaVuSans-49" transform="translate(591.890625 0)"/>
-    </g>
-   </g>
-   <g id="text_17">
     <!-- TRAPPIST-1 g -->
     <g style="fill: #ffffff" transform="translate(132.801605 134.345491) scale(0.08 -0.08)">
      <defs>
@@ -1837,6 +1820,23 @@ z
      <use xlink:href="#DejaVuSans-14" transform="translate(496.484375 0)"/>
      <use xlink:href="#DejaVuSans-3" transform="translate(560.109375 0)"/>
      <use xlink:href="#DejaVuSans-4a" transform="translate(591.890625 0)"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- TRAPPIST-1 f -->
+    <g style="fill: #ffffff" transform="translate(235.380598 115.697906) scale(0.08 -0.08)">
+     <use xlink:href="#DejaVuSans-37"/>
+     <use xlink:href="#DejaVuSans-35" transform="translate(61.078125 0)"/>
+     <use xlink:href="#DejaVuSans-24" transform="translate(126.515625 0)"/>
+     <use xlink:href="#DejaVuSans-33" transform="translate(194.921875 0)"/>
+     <use xlink:href="#DejaVuSans-33" transform="translate(255.21875 0)"/>
+     <use xlink:href="#DejaVuSans-2c" transform="translate(315.515625 0)"/>
+     <use xlink:href="#DejaVuSans-36" transform="translate(345.015625 0)"/>
+     <use xlink:href="#DejaVuSans-37" transform="translate(408.5 0)"/>
+     <use xlink:href="#DejaVuSans-10" transform="translate(460.40625 0)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(496.484375 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(560.109375 0)"/>
+     <use xlink:href="#DejaVuSans-49" transform="translate(591.890625 0)"/>
     </g>
    </g>
    <g id="text_18">
